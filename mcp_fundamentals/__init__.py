@@ -1,0 +1,1 @@
+"""Small MCP client examples."""
